@@ -1,0 +1,13 @@
+LABROX - panduan dari HP Android
+
+1. Ekstrak zip ini (Files by Google > ketuk zip > Ekstrak).
+2. Buat repo di github.com/new (nama: labrox), lalu Add file > Upload files.
+   Pilih SEMUA berkas hasil ekstrak sekaligus (ketuk lama, Pilih semua), Commit changes.
+3. Buka berkas build-apk.yml di repo > ikon pensil (Edit). Ganti nama berkas di kolom atas
+   menjadi:  .github/workflows/build-apk.yml   lalu Commit changes.
+4. Tab Actions > Build APK Android > Run workflow. Tunggu sekitar 5-8 menit,
+   buka run yang hijau, unduh "labrox-apk" di bagian Artifacts, ekstrak, instal app-debug.apk.
+5. Server mabar: render.com > New > Blueprint > pilih repo labrox.
+   Alamat hasilnya (mis. labrox.onrender.com) dimasukkan saat APK pertama dibuka.
+   Alamat yang sama bisa di-install dari Chrome: menu > Install aplikasi.
+Tips: bila halaman upload GitHub sulit dipakai, nyalakan "Situs desktop" di menu Chrome.
